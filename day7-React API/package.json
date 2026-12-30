@@ -22,7 +22,7 @@
 
     "babel-loader": "^8.1.0",
     "css-loader": "^6.8.1",
-    "html-loader": "^0.5.5",
+    "html-loader": "^5.1.0",
     "html-webpack-plugin": "^5.5.0",
     "sass-loader": "^7.1.0",
     "style-loader": "^0.23.1",
